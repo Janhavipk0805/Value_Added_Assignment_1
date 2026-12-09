@@ -1,202 +1,146 @@
+<html>
+    <head>
+        <title>Task 3</title>
+        <!-- Links the external CSS file -->
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class = "navbar"> <!--header tag is used to create header data-->
+            <div class = "logo">  <!--this div tag is used to add logo and small text-->
+                <img src = "./Assets/04.png" class = "icon-img logo-icon"> <!--add image-->
+                <span class = "Brand-name">Skill Travel</span><!--write small title-->
+            </div>
+            <nav class = "nav-items"> <!--Create navbar and its items-->
+                <a href = "#" class = "active">Home</a>
+                <a href = "#">Destination</a>
+                <a href = "#">Packages</a>
+                <a href = "#">About</a>
+                <a href = "#">Contact</a>
+            </nav>
+            <button class = "btn-1">Book Now</button> <!--create one button-->
+        </header>
+        <section class="page">  <!-- main page section -->
+        <div class="page-content">
+            <h1>Explore the World<br>with Skilli Travel</h1>
+            <p>Discover amazing destinations, curated travel<br>packages, and unforgettable experiences.</p>
 
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Skilli Travel</title>
-
-    <!-- Connect external CSS file -->
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <!-- ================= NAVBAR SECTION ================= -->
-
-    <header class="navbar">
-
-        <!-- Website logo and company name -->
-        <div class="company">
-            <img src="Assets/04.png" alt="Skilli Travel Logo">
-            <span>Skilli Travel</span>
+            <!-- Buttons -->
+            <div class="page-buttons">
+                <a href="#" class="btn-2">
+                    <span>Explore Packages →</span>
+                </a>
+                <a href="#" class="btn-3">
+                    <span>Contact Us</span>
+                </a>
+            </div>
         </div>
-
-        <!-- Navigation links -->
-        <nav class="page-link">
-            <a href="#" class="active">Home</a>
-            <a href="#">Destinations</a>
-            <a href="#">Packages</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
-        </nav>
-
-        <!-- Book Now button -->
-        <div class="btn">
-            <button>Book Now</button>
-        </div>
-
-    </header>
-
-
-    <!-- ================= HERO SECTION ================= -->
-
-    <section class="travel-advertisement">
-
-        <!-- Main heading and description -->
-        <div class="info">
-
-            <h2>
-                Explore the World <br>
-                with Skilli Travel
-            </h2>
-
-            <p>
-                Discover amazing destinations, curated travel <br>
-                packages, and unforgettable experiences.
-            </p>
-
-            <!-- Action buttons -->
-            <button class="btn1">Explore Packages &rarr;</button>
-            <button class="btn2">Contact Us</button>
-
-        </div>
-
     </section>
 
+    <!-- SEARCH BAR -->
+    <div class="search-container">
+        <div class="search-box">
 
-    <!-- ================= SEARCH BOX SECTION ================= -->
-
-    <section class="search-box">
-
-        <div class="search-row">
-
-            <!-- Destination search option -->
+            <!-- Destination -->
             <div class="search-item">
-
-                <img src="Assets/03.png" alt="Destination">
-
-                <div class="search-text">
-                    <span class="label">Destination</span>
-                    <span class="placeholder">Where to go</span>
+                <img src="./Assets/03.png"  class="icon-img search-icon">
+                <div>
+                    <h4>Destination</h4>
+                    <p>Where to go?</p>
                 </div>
-
             </div>
 
+            <!-- Vertical  Line -->
+            <div class="divider"></div>
 
-            <!-- Travel date option -->
+            <!-- Travel Date -->
             <div class="search-item">
-
-                <img src="Assets/02.png" alt="Travel Date">
-
-                <div class="search-text">
-                    <span class="label">Travel Date</span>
-                    <span class="placeholder">Select date</span>
+                <img src="./Assets/02.png" class="icon-img search-icon">
+                <div>
+                    <h4>Travel Date</h4>
+                    <p>Select date</p>
                 </div>
-
             </div>
 
+            <!-- Vertical Line -->
+            <div class="divider"></div>
 
-            <!-- Number of travelers option -->
+            <!-- Travelers -->
             <div class="search-item">
-
-                <img src="Assets/01.png" alt="Travelers">
-
-                <div class="search-text">
-                    <span class="label">Travelers</span>
-                    <span class="placeholder">1 Traveler</span>
+                <img src="./Assets/01.png"class="icon-img search-icon">
+                <div>
+                    <h4>Travelers</h4>
+                    <p>1 Traveler</p>
                 </div>
-
             </div>
 
-
-            <!-- Search button -->
-            <button class="search-btn">
-                <img src="Assets/05.png" alt="Search">
-                Search
+            <!-- Search Button -->
+            <button type="button" class="btn-search">
+                <img src="./Assets/05.png" class="icon-img btn-icon">
+                <span>Search</span>
             </button>
 
         </div>
+    </div>
 
-    </section>
+    <!-- DESTINATIONS -->
+    <section class="destinations">
 
-
-    <!-- ================= POPULAR DESTINATIONS ================= -->
-
-    <section class="popular-destination">
-
-        <!-- Section heading -->
-        <div class="container">
-            <span>Popular Destinations</span>
+        <!-- Section Heading with side lines -->
+        <div class="section-header">
+            <span class="line"></span>
+            <h2>Popular Destinations</h2>
+            <span class="line"></span>
         </div>
 
+        <!-- 3-Column Cards Grid -->
+        <div class="cards-container">
 
-        <!-- Destination cards -->
-        <div class="cards">
-
-
-            <!-- Lonavala destination card -->
-            <div class="card-info">
-
-                <img src="Assets/08.png" alt="Lonavala">
-
-                <div class="card-details">
-
+            <!-- Card 1: Lonavala -->
+            <div class="card">
+                <img src="./Assets/08.png" class="card-bg">
+                <div class="card-info">
                     <div>
                         <h3>Lonavala</h3>
-                        <p>📍 Maharashtra</p>
+                        <p class="location">
+                            <img src="./Assets/06.png" class="icon-img small-icon">
+                            <span>Maharashtra</span>
+                        </p>
                     </div>
-
-                    <span class="price">₹4,999</span>
-
+                    <span class="price-tag">₹4,999</span>
                 </div>
-
             </div>
 
-
-            <!-- Goa destination card -->
-            <div class="card-info">
-
-                <img src="Assets/09.png" alt="Goa">
-
-                <div class="card-details">
-
+            <!-- Card 2: Goa -->
+            <div class="card">
+                <img src="./Assets/10.png" class="card-bg">
+                <div class="card-info">
                     <div>
                         <h3>Goa</h3>
-                        <p>📍 India</p>
+                        <p class="location">
+                            <img src="./Assets/06.png" class="icon-img small-icon">
+                            <span>India</span>
+                        </p>
                     </div>
-
-                    <span class="price">₹8,999</span>
-
+                    <span class="price-tag">₹8,999</span>
                 </div>
-
             </div>
 
-
-            <!-- Manali destination card -->
-            <div class="card-info">
-
-                <img src="Assets/10.png" alt="Manali">
-
-                <div class="card-details">
-
+            <!-- Card 3: Manali -->
+            <div class="card">
+                <img src="./Assets/09.png" class="card-bg">
+                <div class="card-info">
                     <div>
                         <h3>Manali</h3>
-                        <p>📍 Himachal Pradesh</p>
+                        <p class="location">
+                            <img src="./Assets/06.png"class="icon-img small-icon">
+                            <span>Himachal Pradesh</span>
+                        </p>
                     </div>
-
-                    <span class="price">₹12,999</span>
-
+                    <span class="price-tag">₹12,999</span>
                 </div>
-
             </div>
 
-
         </div>
-
     </section>
-
-</body>
+    </body>
 </html>
