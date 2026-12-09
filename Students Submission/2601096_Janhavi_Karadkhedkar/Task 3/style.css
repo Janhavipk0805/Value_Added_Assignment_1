@@ -1,56 +1,77 @@
+
+/* Applies common settings to all elements */
 *{
-    margin: 0; /* Removes the default outer spacing */
-    padding: 0; /* Removes the default inner spacing */
-    box-sizing: border-box; /* Includes padding and border within the element's total width and height */
-    font-family: Arial, Helvetica, sans-serif; /* all content is used this font family*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
+/* Sets the default page colors */
 body{
-    background-color:#f8f9fc; /* set background color of body */
-    color:#1e293b;  /* set font color of all text */
+    background-color:#f8f9fc;
+    color:#1e293b;
 }
+
+/* Common styling for images and icons */
 .icon-img{
-    display:inline-block; /* Display element inline while allowing width and height */
-    object-fit: contain; /* fit image without cropping */
-    vertical-align: middle; /* Align the element vertically in the middle */
+    display:inline-block;
+    object-fit: contain;
+    vertical-align: middle;
 }
+
+/* Main navigation bar styling */
 .navbar{
     background-color: #ffffff;
     padding:18px 60px;
     display:flex;
     align-items:center
 }
+
+/* Aligns the logo and brand name */
 .logo{
-    display:flex; /* Arranges items in a flexible row */
-    align-items: center; /* items to the center*/
-    gap: 10px; /* gap between two items */
+    display:flex;
+    align-items: center;
+    gap: 10px;
 }
+
+/* Controls the logo image size */
 .logo-icon{
-    width: 24px;  /* set width of page */
-    height:24px;   /* set height of page */
+    width: 24px;
+    height:24px;
 }
+
+/* Styles the website name */
 .Brand-name{
-    font-size: 22px; /* set size of text */
-    font-weight: bold; /* set thickness of text */
+    font-size: 22px;
+    font-weight: bold;
     color:#0f172a;
     margin-right: 320px ;
 }
+
+/* Arranges navigation links in a row */
 .nav-items{
     display:flex;
     gap: 30px;
 }
+
+/* Styles individual navigation links */
 .nav-items a{
-    text-decoration: none; /* Removes text decorations such as underline, overline*/
-    color: #475569; 
+    text-decoration: none;
+    color: #475569;
     font-size: 15px;
     font-weight: 500;
     padding-bottom: 5px;
     margin:10px 10px;
 }
+
+/* Highlights the currently selected link */
 .nav-items a.active{
     color:#6d4aff;
     border-bottom: 2px solid #6d4aff;
 }
+
+/* Styles the booking button */
 .btn-1{
     background-color: #6d4aff;
     color: #ffffff;
@@ -62,23 +83,27 @@ body{
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    margin-left: 200px;
+    margin-left: 400px;
 }
+
+/* Main banner background and layout */
 .page {
-    background-image: linear-gradient(to right, #0f172abf, #0f172a33), url('./Assets/07.png');/* Adds a linear gradient  from  background image */
-    background-size: cover;  /* Covers the entire container with the background image */
-    background-position: center;  /* Positions the background image at the center */
-    height: 480px;
+    background-image: linear-gradient(to right, #0f172abf, #0f172a33), url('./Assets/07.png');
+    background-size: cover;
+    background-position: center;
+    height: 350px;
     padding: 80px 60px;
     color: #ffffff;
 }
 
+/* Styles the main banner heading */
 .page-content h1 {
     font-size: 48px;
     line-height: 1.2;
     margin-bottom: 18px;
 }
 
+/* Styles the banner description */
 .page-content p {
     font-size: 18px;
     line-height: 1.5;
@@ -86,13 +111,14 @@ body{
     margin-bottom: 30px;
 }
 
+/* Arranges banner buttons side by side */
 .page-buttons {
     display: flex;
     gap: 15px;
     align-items: center;
 }
 
-/* button 2 in page */
+/* Styles the explore packages button */
 .btn-2{
     background-color: #6d4aff;
     color: #ffffff;
@@ -104,8 +130,9 @@ body{
     display: inline-flex;
     align-items: center;
     gap: 8px;
-
 }
+
+/* Styles the contact button */
 .btn-3 {
     background-color: rgba(255, 255, 255, 0.15);
     color: #ffffff;
@@ -120,7 +147,9 @@ body{
     gap: 8px;
 }
 
-/* ================= SEARCH BAR ================= */
+/* SEARCH BAR */
+
+/* Positions the search box below the banner */
 .search-container {
     display: flex;
     justify-content: center;
@@ -128,6 +157,7 @@ body{
     padding: 0 20px;
 }
 
+/* Main search box layout */
 .search-box {
     background-color: #ffffff;
     width: 100%;
@@ -140,36 +170,40 @@ body{
     align-items: center;
 }
 
+/* Aligns each search option and its icon */
 .search-item {
     display: flex;
     align-items: center;
     gap: 12px;
 }
 
+/* Sets the search icon dimensions */
 .search-icon {
     width: 24px;
     height: 24px;
 }
 
+/* Styles search option headings */
 .search-item h4 {
     font-size: 14px;
     color: #0f172a;
     margin-bottom: 4px;
 }
 
+/* Styles search option descriptions */
 .search-item p {
     font-size: 13px;
     color: #64748b;
 }
 
-/* Divider line between items */
+/* Adds vertical lines between search options */
 .divider {
     width: 1px;
     height: 40px;
     background-color: #e2e8f0;
 }
 
-/* Search  button */
+/* Styles the search button */
 .btn-search {
     background-color: #6d4aff;
     color: #ffffff;
@@ -183,18 +217,23 @@ body{
     align-items: center;
     gap: 8px;
 }
+
+/* Controls the search button icon size */
 .btn-icon {
     width: 16px;
     height: 16px;
 }
 
 /* DESTINATIONS */
+
+/* Adds spacing around the destinations section */
 .destinations {
     padding: 60px;
     max-width: 1250px;
     margin: 0 auto;
 }
 
+/* Aligns the section heading and decorative lines */
 .section-header {
     display: flex;
     align-items: center;
@@ -203,24 +242,27 @@ body{
     margin-bottom: 40px;
 }
 
+/* Styles the destinations heading */
 .section-header h2 {
     font-size: 26px;
     color: #0f172a;
 }
 
+/* Creates decorative lines beside the heading */
 .section-header .line {
     width: 40px;
     height: 3px;
     background-color: #6d4aff;
 }
 
-/* 3 cards side by side */
+/* Arranges destination cards in three columns */
 .cards-container {
     display: flex;
     gap: 25px;
     justify-content: space-between;
 }
 
+/* Sets the layout and appearance of each card */
 .card {
     position: relative;
     width: 32%;
@@ -230,6 +272,7 @@ body{
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
+/* Fits destination images inside the cards */
 .card-bg {
     width: 100%;
     height: 100%;
@@ -237,7 +280,7 @@ body{
     display: block;
 }
 
-/* Bottom overlay on card */
+/* Adds destination details over the bottom of each image */
 .card-info {
     position: absolute;
     bottom: 0;
@@ -251,11 +294,13 @@ body{
     align-items: flex-end;
 }
 
+/* Styles destination names */
 .card-info h3 {
     font-size: 20px;
     margin-bottom: 4px;
 }
 
+/* Aligns the location icon and text */
 .location {
     display: flex;
     align-items: center;
@@ -264,12 +309,13 @@ body{
     color: #e2e8f0;
 }
 
+/* Sets the location icon size */
 .small-icon {
     width: 14px;
     height: 14px;
 }
 
-/* Price badge */
+/* Styles the destination price label */
 .price-tag {
     background-color: #ffffff;
     color: #0f172a;
